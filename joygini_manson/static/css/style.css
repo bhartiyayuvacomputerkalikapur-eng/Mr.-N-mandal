@@ -1,0 +1,26 @@
+:root {
+  --primary: #2b4eff;
+  --dark: #111827;
+  --muted: #6b7280;
+  --bg: #f5f7fb;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, sans-serif;
+  color: var(--dark);
+  background: var(--bg);
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin-inline: auto;
+  padding: 2rem 0;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: 0 10px 30px rgb(17 24 39 / 0.08);
+}
